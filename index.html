@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafhael Julianto — Business Information Technology &amp; Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        canvas: '#F7F7F5',
+                        paper: '#EFECE6',
+                        ink: '#141414',
+                        accent: '#1D4ED8',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F7F7F5;
+            color: #141414;
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .swiss-row {
+            transition: background-color 0.15s ease;
+        }
+        .swiss-row:hover {
+            background-color: #EFECE6;
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: #FFFFFF; }
+        }
+    </style>
+</head>
+<body class="bg-canvas text-ink selection:bg-accent selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-canvas/95 backdrop-blur border-b border-ink">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <span class="w-2.5 h-2.5 bg-accent inline-block"></span>
+                <span class="font-mono text-xs font-semibold tracking-wider uppercase">RJ // PORTFOLIO ARCHIVE</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-6 font-mono text-xs uppercase tracking-wider">
+                <a href="#projects" class="hover:text-accent transition-colors">01. Projects</a>
+                <a href="#experience" class="hover:text-accent transition-colors">02. Experience</a>
+                <a href="#credentials" class="hover:text-accent transition-colors">03. Credentials</a>
+                <a href="#contact" class="hover:text-accent transition-colors">04. Contact</a>
+            </nav>
+            <a href="https://canva.link/xtuh4srcblxdab4" target="_blank" rel="noopener" class="no-print font-mono text-xs uppercase tracking-wider border border-ink px-3 py-1.5 hover:bg-ink hover:text-canvas transition-colors">Portfolio PDF</a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-12">
+
+        <!-- HERO SECTION -->
+        <section class="border border-ink bg-canvas">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Left Column: Identity & Summary -->
+                <div class="lg:col-span-8 p-6 sm:p-8 lg:border-r border-ink flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <p class="font-mono text-xs uppercase tracking-widest text-accent font-semibold">
+                            Business Information Technology • BINUS University (GPA 3.56 / 4.00)
+                        </p>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none uppercase">
+                            Rafhael Julianto
+                        </h1>
+                        <p class="text-base sm:text-lg text-neutral-700 leading-relaxed max-w-2xl">
+                            Mahasiswa tingkat sarjana Business Information Technology dengan fondasi Teknik Komputer &amp; Jaringan bersertifikat resmi <strong>MTCNA</strong> serta pengalaman praktis dalam analisis kebutuhan sistem (BPMN, UML, ERD), perancangan basis data relasional (MySQL), dan kepemimpinan proyek lintas fungsi.
+                        </p>
+                    </div>
+
+                    <!-- Quick Action Buttons -->
+                    <div class="pt-4 border-t border-ink/20 flex flex-wrap items-center gap-3 no-print">
+                        <button onclick="copyText('rafhael.julianto@binus.ac.id', 'Email berhasil disalin')" class="font-mono text-xs uppercase tracking-wider bg-ink text-canvas px-4 py-2.5 hover:bg-accent transition-colors">
+                            Copy Email
+                        </button>
+                        <button onclick="copyText('+62 851-5614-0167', 'Nomor WhatsApp berhasil disalin')" class="font-mono text-xs uppercase tracking-wider border border-ink px-4 py-2.5 hover:bg-paper transition-colors">
+                            Copy WhatsApp
+                        </button>
+                        <a href="https://www.linkedin.com/in/rafhael-julianto-43b544312/" target="_blank" rel="noopener" class="font-mono text-xs uppercase tracking-wider border border-ink px-4 py-2.5 hover:bg-paper transition-colors">
+                            LinkedIn ↗
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Portrait Photo -->
+                <div class="lg:col-span-4 bg-paper flex flex-col justify-between border-t lg:border-t-0 border-ink">
+                    <div class="relative aspect-[4/3] lg:aspect-auto lg:h-full min-h-[260px] overflow-hidden bg-neutral-200">
+                        <img
+                            src="./assets/profile.jpg"
+                            alt="Rafhael Julianto"
+                            class="w-full h-full object-cover object-top"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x700/EFECE6/141414?text=TARUH+FOTO+DI+%0A./assets/profile.jpg';"
+                        >
+                    </div>
+                    <div class="border-t border-ink px-4 py-2 bg-canvas flex items-center justify-between font-mono text-[11px] text-neutral-600">
+                        <span>ID: RJ-BIT-2026</span>
+                        <span>MTCNA CERTIFIED</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 01: TECHNICAL PROJECTS -->
+        <section id="projects" class="space-y-4">
+            <div class="flex flex-wrap items-end justify-between gap-2 border-b-2 border-ink pb-2">
+                <div>
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-accent">01 // SYSTEMS &amp; SOFTWARE</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight uppercase">Technical Projects</h2>
+                </div>
+                <p class="font-mono text-xs text-neutral-600">Klik baris proyek untuk melihat detail &amp; dokumentasi →</p>
+            </div>
+
+            <div class="border border-ink bg-canvas overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[680px]">
+                    <thead>
+                        <tr class="border-b border-ink bg-paper font-mono text-xs uppercase tracking-wider">
+                            <th class="py-3 px-4 border-r border-ink w-14">NO.</th>
+                            <th class="py-3 px-4 border-r border-ink w-24">YEAR</th>
+                            <th class="py-3 px-4 border-r border-ink">PROJECT &amp; FOCUS</th>
+                            <th class="py-3 px-4 border-r border-ink">ROLE &amp; STACK</th>
+                            <th class="py-3 px-4 w-32 text-right">ACTION</th>
+                        </tr>
+                    </thead>
+                    <tbody id="projects-table-body" class="divide-y divide-ink text-sm">
+                        <!-- Rendered via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 02: EXPERIENCE & ACTIVITIES (PHOTO DOCUMENTATION) -->
+        <section id="experience" class="space-y-4">
+            <div class="flex flex-wrap items-end justify-between gap-2 border-b-2 border-ink pb-2">
+                <div>
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-accent">02 // LEADERSHIP, FIELD &amp; DOCUMENTATION</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight uppercase">Experience &amp; Activities</h2>
+                </div>
+                <p class="font-mono text-xs text-neutral-600">Klik item aktivitas untuk membuka galeri dokumentasi foto →</p>
+            </div>
+
+            <div class="border border-ink bg-canvas overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[680px]">
+                    <thead>
+                        <tr class="border-b border-ink bg-paper font-mono text-xs uppercase tracking-wider">
+                            <th class="py-3 px-4 border-r border-ink w-14">NO.</th>
+                            <th class="py-3 px-4 border-r border-ink w-32">PERIOD</th>
+                            <th class="py-3 px-4 border-r border-ink">ACTIVITY / ORGANIZATION</th>
+                            <th class="py-3 px-4 border-r border-ink">ROLE</th>
+                            <th class="py-3 px-4 border-r border-ink w-36">DOCUMENTATION</th>
+                            <th class="py-3 px-4 w-32 text-right">GALLERY</th>
+                        </tr>
+                    </thead>
+                    <tbody id="experience-table-body" class="divide-y divide-ink text-sm">
+                        <!-- Rendered via JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Additional Work & Internship Record (Compact Grid) -->
+            <div class="border border-ink bg-canvas">
+                <div class="border-b border-ink px-4 py-2 bg-paper font-mono text-xs font-bold uppercase tracking-wider">
+                    02.B // ADDITIONAL WORK &amp; INTERNSHIP RECORD
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-ink">
+                    <div class="p-4 space-y-1.5">
+                        <div class="font-mono text-xs text-accent font-semibold">MAR 2026 – PRESENT</div>
+                        <h3 class="font-bold text-base">Part-Time Promotion &amp; Student Engagement Staff</h3>
+                        <p class="font-mono text-xs text-neutral-600">BINUS University Kampus Bekasi</p>
+                        <p class="text-xs text-neutral-700 leading-relaxed pt-1">
+                            Menyampaikan presentasi program studi dan fasilitas teknologi kepada calon mahasiswa serta orang tua, memfasilitasi konsultasi kurikulum, dan memandu tur kampus.
+                        </p>
+                        <img src="./assets/promotion-1.jpg" alt="Bersama tim promosi BINUS University" class="w-full aspect-[3/2] object-cover border border-ink cursor-zoom-in" onclick="openLightbox(this.getAttribute('src'), this.alt)">
+                    </div>
+                    <div class="p-4 space-y-1.5">
+                        <div class="font-mono text-xs text-accent font-semibold">APR 2024 – MAY 2024</div>
+                        <h3 class="font-bold text-base">Store Cashier &amp; Inventory Administration</h3>
+                        <p class="font-mono text-xs text-neutral-600">Toko Abadi Jaya</p>
+                        <p class="text-xs text-neutral-700 leading-relaxed pt-1">
+                            Mengelola transaksi POS harian tunai/nontunai dengan akurasi rekonsiliasi 100%, mencatat arus barang masuk-keluar, serta menyusun laporan stok inventaris.
+                        </p>
+                    </div>
+                    <div class="p-4 space-y-1.5">
+                        <div class="font-mono text-xs text-accent font-semibold">JAN 2023 – MAR 2023</div>
+                        <h3 class="font-bold text-base">Education Specialist &amp; Technical Support Intern</h3>
+                        <p class="font-mono text-xs text-neutral-600">PT Mabito Karya / Axioo Class Program</p>
+                        <p class="text-xs text-neutral-700 leading-relaxed pt-1">
+                            Mendukung pelatihan perakitan komputer, diagnostik perangkat keras, serta pemeliharaan laboratorium komputer bagi sekolah kejuruan mitra.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 03: EDUCATION, CERTIFICATION & HONORS -->
+        <section id="credentials" class="grid grid-cols-1 lg:grid-cols-12 border border-ink bg-canvas">
+            <!-- Education & Cert -->
+            <div class="lg:col-span-7 p-6 border-b lg:border-b-0 lg:border-r border-ink space-y-5">
+                <div class="border-b border-ink pb-2">
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-accent">03.A // ACADEMIC &amp; CERTIFICATION</span>
+                    <h2 class="text-xl font-extrabold uppercase">Education &amp; Credentials</h2>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+                        <div>
+                            <h3 class="font-bold text-base">BINUS University — S1 Business Information Technology</h3>
+                            <p class="text-xs text-neutral-600">Database Systems, Systems Analysis &amp; Design, Enterprise Systems, Business Process Modeling</p>
+                        </div>
+                        <span class="font-mono text-xs font-bold text-accent shrink-0">2024 – PRESENT • GPA 3.56</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 pt-3 border-t border-ink/15">
+                        <div>
+                            <h3 class="font-bold text-base">SMK Ananda Bekasi — Teknik Komputer dan Jaringan (TKJ)</h3>
+                            <p class="text-xs text-neutral-600">Routing &amp; Switching, Server Administration, Structured Cabling, Hardware Diagnostics</p>
+                        </div>
+                        <span class="font-mono text-xs font-semibold text-neutral-600 shrink-0">2021 – 2024</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 pt-3 border-t border-ink/15">
+                        <div>
+                            <h3 class="font-bold text-base">MikroTik Certified Network Associate (MTCNA)</h3>
+                            <p class="text-xs text-neutral-600">Official MikroTik RouterOS Certification (Firewall, Bandwidth Management, Routing)</p>
+                        </div>
+                        <span class="font-mono text-xs font-semibold text-emerald-700 shrink-0">VALID: 2024 – 2027</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Competencies & Honors -->
+            <div class="lg:col-span-5 p-6 space-y-5 bg-paper/50">
+                <div class="border-b border-ink pb-2">
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-accent">03.B // COMPETENCIES &amp; HONORS</span>
+                    <h2 class="text-xl font-extrabold uppercase">Skills &amp; Awards</h2>
+                </div>
+                <div class="space-y-3 text-xs">
+                    <div>
+                        <span class="font-mono font-bold uppercase block text-neutral-600 mb-1">Business &amp; Systems Analysis</span>
+                        <p class="font-medium text-ink">BPMN, UML (Use Case, Activity, Sequence), ERD, BRD/PRD Documentation, User Research</p>
+                    </div>
+                    <div>
+                        <span class="font-mono font-bold uppercase block text-neutral-600 mb-1">Technical &amp; Database</span>
+                        <p class="font-medium text-ink">MySQL, SQL Queries, PHP, RESTful APIs, MikroTik RouterOS, LAN/Wi-Fi &amp; Hardware Support</p>
+                    </div>
+                    <div class="pt-3 border-t border-ink/15 space-y-2">
+                        <span class="font-mono font-bold uppercase block text-neutral-600">Competition Honors</span>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold">2nd Winner — Business Pitching (Startpreneur)</span>
+                            <span class="font-mono text-neutral-600">2025</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold">3rd Winner — National Business Debate (B-ACE)</span>
+                            <span class="font-mono text-neutral-600">2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER / CONTACT -->
+        <footer id="contact" class="border border-ink bg-ink text-canvas p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div class="space-y-1">
+                <span class="font-mono text-xs uppercase tracking-widest text-blue-400">04 // CONTACT &amp; AVAILABILITY</span>
+                <h2 class="text-2xl font-extrabold uppercase">Siap Berkontribusi di Tim Anda</h2>
+                <p class="text-sm text-neutral-300">Terbuka untuk posisi magang Business Analyst, IT Systems Analyst, atau IT Support.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 font-mono text-xs uppercase no-print">
+                <button onclick="copyText('rafhael.julianto@binus.ac.id', 'Email berhasil disalin')" class="bg-canvas text-ink px-4 py-2.5 font-bold hover:bg-accent hover:text-white transition-colors">
+                    rafhael.julianto@binus.ac.id
+                </button>
+                <button onclick="copyText('+62 851-5614-0167', 'Nomor WhatsApp berhasil disalin')" class="border border-canvas px-4 py-2.5 hover:bg-canvas hover:text-ink transition-colors">
+                    +62 851-5614-0167
+                </button>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- DETAIL & PHOTO GALLERY MODAL -->
+    <div id="detail-modal" class="fixed inset-0 z-50 hidden bg-ink/75 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6" onclick="if(event.target === this) closeDetailModal()">
+        <div class="bg-canvas border-2 border-ink w-full max-w-4xl max-h-[90vh] flex flex-col shadow-2xl">
+            <!-- Modal Header -->
+            <div class="border-b border-ink px-5 py-3.5 bg-paper flex items-center justify-between gap-4">
+                <div>
+                    <span id="modal-meta" class="font-mono text-xs font-bold uppercase tracking-wider text-accent block">CATEGORY • YEAR</span>
+                    <h3 id="modal-title" class="text-lg sm:text-xl font-extrabold uppercase tracking-tight">Project / Activity Title</h3>
+                </div>
+                <button onclick="closeDetailModal()" class="font-mono text-xs uppercase font-bold border border-ink px-3 py-1.5 bg-canvas hover:bg-ink hover:text-canvas transition-colors shrink-0">
+                    Close [ESC]
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-5 sm:p-6 overflow-y-auto space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                    <div class="md:col-span-5 space-y-2">
+                        <span class="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500 block">Role &amp; Context</span>
+                        <p id="modal-role" class="font-bold text-sm text-ink"></p>
+                        <p id="modal-summary" class="text-sm text-neutral-700 leading-relaxed pt-1"></p>
+                    </div>
+                    <div class="md:col-span-7 space-y-2">
+                        <span class="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500 block">Key Deliverables &amp; Execution</span>
+                        <ul id="modal-highlights" class="space-y-1.5 text-sm text-neutral-800 list-disc pl-4">
+                            <!-- Highlights rendered via JS -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Photo Documentation Gallery -->
+                <div id="modal-gallery-wrapper" class="pt-4 border-t border-ink space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="font-mono text-xs font-bold uppercase tracking-wider text-ink">Documentation Photos (Klik gambar untuk perbesar)</span>
+                        <span id="modal-photo-count" class="font-mono text-xs text-neutral-500"></span>
+                    </div>
+                    <div id="modal-gallery" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Photos rendered via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX ZOOM MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[60] hidden bg-ink/90 flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="max-w-5xl w-full flex flex-col items-end gap-2" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="font-mono text-xs uppercase font-bold bg-canvas text-ink px-3 py-1.5 border border-ink hover:bg-accent hover:text-white">
+                Close Zoom [ESC]
+            </button>
+            <img id="lightbox-img" src="" alt="Zoomed Documentation" class="w-full max-h-[82vh] object-contain border-2 border-canvas bg-neutral-900">
+            <p id="lightbox-caption" class="font-mono text-xs text-canvas w-full text-left pt-1"></p>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-ink text-canvas font-mono text-xs uppercase tracking-wider px-4 py-3 border border-canvas shadow-lg">
+        Copied to clipboard
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. DATA PROYEK TEKNIS (INPUT FOTO LOKAL DI FOLDER ./assets/ DI SINI)
+        // =========================================================================
+        const TECHNICAL_PROJECTS = [
+            {
+                id: 'booqu',
+                no: '01',
+                year: '2026',
+                title: 'Booqu — AI-Assisted Digital Reading Platform Concept',
+                subtitle: 'System Requirements, UX Research & Product Specification',
+                role: 'UX Researcher & Systems Analyst (TechSprint Innovation Cup 2026)',
+                summary: 'Merancang konsep platform literasi digital interaktif yang menjembatani minat baca generasi muda dengan fitur kurasi cerdas dan pengecekan stok buku O2O.',
+                highlights: [
+                    'Dikerjakan bersama Team Paper Rings (4 orang) sebagai UX proposal dengan pendekatan Design Thinking.',
+                    'User interview untuk memahami cara memilih buku, yang dirangkum menjadi user persona, empathy map, dan How Might We.',
+                    'Empat fitur utama: Interactive Product Sample, Multi-Book Synthesizer, O2O Stock Checker, dan Contextual AI Companion.',
+                    'Perancangan navigation map, prototype Figma, dan rencana usability testing.'
+                ],
+                link: { url: 'https://www.figma.com/proto/pRf0YI5pjxPI1OCGw0uJvu/Booqu?node-id=146-297&page-id=0%3A1&starting-point-node-id=146%3A195', label: 'Buka prototype Figma' },
+                photos: []
+            },
+            {
+                id: 'androa',
+                no: '02',
+                year: '2025',
+                title: 'Androa — Social Fashion & E-Commerce Web Prototype',
+                subtitle: 'Back-End Architecture, RESTful APIs & Relational Database',
+                role: 'Back-End Developer (Node.js / PHP, MySQL, RESTful API)',
+                summary: 'Membangun fondasi arsitektur server-side dan skema basis data relasional untuk platform e-commerce berbasis komunitas fashion.',
+                highlights: [
+                    'Merancang skema database relasional ternormalisasi (ERD) untuk manajemen profil pengguna, unggahan komunitas, dan katalog produk.',
+                    'Mengembangkan endpoint RESTful API modular untuk pengelolaan feed konten dan simulasi transaksi checkout.',
+                    'Menerapkan autentikasi sesi pengguna serta pengujian integritas data antar-tabel pada lingkungan lokal.'
+                ],
+                photos: [
+                    { src: './assets/androa-1.jpg', caption: 'Androa — Halaman artikel fashion' },
+                    { src: './assets/androa-2.jpg', caption: 'Androa — Galeri outfit di beranda' }
+                ]
+            },
+            {
+                id: 'kenangin',
+                no: '03',
+                year: '2025',
+                title: 'Kenangin Kopi — Multi-Branch Café Ordering & Admin System',
+                subtitle: 'Full-Stack Web Application & Back-Office CRUD Portal',
+                role: 'Full-Stack Web Developer (PHP, MySQL, JavaScript, HTML/CSS)',
+                summary: 'Aplikasi web pemesanan minuman multi-cabang yang dilengkapi dasbor administratif terpusat untuk manajemen menu dan cabang.',
+                highlights: [
+                    'Membangun alur pemesanan pelanggan berbasis web dari pemilihan lokasi cabang hingga ringkasan pesanan.',
+                    'Mengembangkan modul back-office CRUD lengkap untuk pengelolaan daftar menu, harga, dan data cabang.',
+                    'Mengintegrasikan validasi formulir sisi klien dan server dengan kueri SQL terstruktur.'
+                ],
+                photos: [
+                    { src: './assets/kenangin-1.jpg', caption: 'Kenangin Kopi — Daftar kedai untuk pelanggan' },
+                    { src: './assets/kenangin-2.jpg', caption: 'Kenangin Kopi — Admin: tambah cabang' },
+                    { src: './assets/kenangin-3.jpg', caption: 'Kenangin Kopi — Admin: kelola cabang' }
+                ]
+            }
+        ];
+
+        // =========================================================================
+        // 2. DATA PENGALAMAN & AKTIVITAS (SESUAI FOLDER DOKUMENTASI FOTO KAMU)
+        // =========================================================================
+        const EXPERIENCE_ACTIVITIES = [
+            {
+                id: 'breaksfest',
+                no: '01',
+                period: '2025 – 2026',
+                title: 'Breaksfest — Breakthrough & Society Festival',
+                role: 'Project Manager (2026) & Logistics Coordinator (2025)',
+                summary: 'Memimpin perencanaan strategis, koordinasi lintas divisi, dan operasional lapangan untuk festival kepedulian lingkungan serta seminar sosial.',
+                highlights: [
+                    'Dipercaya menjadi Project Manager Breaksfest 2026 setelah sebelumnya memimpin divisi Logistik pada Breaksfest 2025.',
+                    'Mengelola jadwal induk kegiatan, pengadaan perlengkapan teknis, dan koordinasi relawan di lokasi acara.',
+                    'Memastikan kelancaran alur acara dan mitigasi kendala teknis lapangan secara real-time.'
+                ],
+                photos: [
+                    { src: './assets/breaksfest-1.jpg', caption: 'Breaksfest 2026 — Sesi di panggung utama' },
+                    { src: './assets/breaksfest-2.jpg', caption: 'Breaksfest 2026 — Penyerahan piagam kepada warga' },
+                    { src: './assets/breaksfest-3.jpg', caption: 'Breaksfest — Briefing panitia di lapangan' }
+                ]
+            },
+            {
+                id: 'bprenuer',
+                no: '02',
+                period: '2025 – 2026',
+                title: 'B-Preneur BINUS University (Breeliance & Program Kerja)',
+                role: 'Project Manager Breeliance, Staff Pengurus & CEx B-Snap',
+                summary: 'Berperan aktif dalam kepengurusan organisasi kewirausahaan mahasiswa BINUS serta memimpin eksekusi proyek unggulan Breeliance.',
+                highlights: [
+                    'Project Manager Breeliance 2026: Memimpin timeline proyek, rapat lintas divisi, dan eksekusi acara bisnis.',
+                    'Staff Pengurus Entrepreneur: Merancang dan menjalankan program kerja pembinaan kewirausahaan mahasiswa.',
+                    'Customer Experience & Operations (B-Snap): Menangani operasional teknis unit photobooth dan pelayanan pengunjung.'
+                ],
+                photos: [
+                    { src: './assets/bpreneur-1.jpg', caption: 'B-Preneur — Foto bersama pengurus' },
+                    { src: './assets/bpreneur-2.jpg', caption: 'Breeliance — Apresiasi bersama tim' },
+                    { src: './assets/bpreneur-3.jpg', caption: 'B-Snap — Setup unit photobooth' }
+                ]
+            },
+            {
+                id: 'proto',
+                no: '03',
+                period: '2026',
+                title: 'Proto-A-Thon 2026 — International Prototype Competition',
+                role: 'Operational & Technical Field Coordinator',
+                summary: 'Mengendalikan operasional teknis panggung, sistem komunikasi lapangan, dan ketepatan rundown pada kompetisi desain prototipe skala internasional.',
+                highlights: [
+                    'Mengelola sarana komunikasi radio dua arah (HT), sistem audio-visual, dan kesiapan perangkat presentasi peserta.',
+                    'Mengawal jadwal sesi penjurian dan pitching agar berjalan tepat waktu sesuai rundown acara.',
+                    'Berkoordinasi langsung dengan tim acara dan juri untuk menyelesaikan kendala teknis di lapangan.'
+                ],
+                photos: [
+                    { src: './assets/proto-1.jpg', caption: 'Proto-A-Thon 2026 — Panitia di lokasi acara' },
+                    { src: './assets/proto-2.jpg', caption: 'Proto-A-Thon 2026 — Persiapan perangkat HT' }
+                ]
+            },
+            {
+                id: 'volunteer',
+                no: '04',
+                period: '2024 – 2026',
+                title: 'Campus Mentoring & Community Volunteering',
+                role: 'Freshmen Leader / Partner (B29) & Event Volunteer',
+                summary: 'Terlibat aktif dalam pendampingan orientasi mahasiswa baru BINUS serta berbagai kegiatan sosial dan kerelawanan komunitas.',
+                highlights: [
+                    'Membimbing mahasiswa baru selama masa orientasi intensif dan pendampingan akademik satu tahun penuh.',
+                    'Berpartisipasi sebagai relawan lapangan dalam kegiatan sosial, edukasi, dan pengelolaan alur peserta acara.',
+                    'Membangun komunikasi efektif dan kerja sama tim dalam lingkungan yang dinamis.'
+                ],
+                photos: [
+                    { src: './assets/volunteer-1.jpg', caption: 'Talkshow Bincang-Bincang with Gita' }
+                ]
+            },
+            {
+                id: 'itsupport',
+                no: '05',
+                period: '2024 – Present',
+                title: 'IT Hardware Maintenance & Network Troubleshooting',
+                role: 'Freelance IT Support Technician (MTCNA Certified)',
+                summary: 'Layanan teknis mandiri untuk perawatan perangkat keras komputer/laptop serta konfigurasi jaringan lokal (LAN/Wi-Fi).',
+                highlights: [
+                    'Menangani diagnostik kerusakan perangkat keras, penggantian thermal paste, serta upgrade SSD/RAM pada 30+ perangkat klien.',
+                    'Melakukan instalasi sistem operasi (Windows/Linux), driver, dan optimalisasi performa sistem.',
+                    'Mengonfigurasi router MikroTik/SOHO, pengkabelan LAN, serta troubleshooting konektivitas jaringan.'
+                ],
+                photos: [
+                    { src: './assets/it-support-1.jpg', caption: 'IT Support — Pemasangan SSD pada laptop' },
+                    { src: './assets/it-support-2.jpg', caption: 'IT Support — Pembongkaran dan perawatan laptop' }
+                ]
+            }
+        ];
+
+        // =========================================================================
+        // RENDER TABLES
+        // =========================================================================
+        function renderTables() {
+            const projectsBody = document.getElementById('projects-table-body');
+            if (projectsBody) {
+                projectsBody.innerHTML = TECHNICAL_PROJECTS.map((item, idx) => `
+                    <tr class="swiss-row cursor-pointer" onclick="openDetailModal('project', ${idx})">
+                        <td class="py-3.5 px-4 border-r border-ink font-mono text-xs font-bold">${item.no}</td>
+                        <td class="py-3.5 px-4 border-r border-ink font-mono text-xs">${item.year}</td>
+                        <td class="py-3.5 px-4 border-r border-ink">
+                            <div class="font-bold text-ink">${item.title}</div>
+                            <div class="text-xs text-neutral-600 mt-0.5">${item.subtitle}</div>
+                        </td>
+                        <td class="py-3.5 px-4 border-r border-ink text-xs font-medium text-neutral-700">${item.role}</td>
+                        <td class="py-3.5 px-4 text-right font-mono text-xs font-bold text-accent uppercase">
+                            Open Spec ↗
+                        </td>
+                    </tr>
+                `).join('');
+            }
+
+            const expBody = document.getElementById('experience-table-body');
+            if (expBody) {
+                expBody.innerHTML = EXPERIENCE_ACTIVITIES.map((item, idx) => `
+                    <tr class="swiss-row cursor-pointer" onclick="openDetailModal('experience', ${idx})">
+                        <td class="py-3.5 px-4 border-r border-ink font-mono text-xs font-bold">${item.no}</td>
+                        <td class="py-3.5 px-4 border-r border-ink font-mono text-xs">${item.period}</td>
+                        <td class="py-3.5 px-4 border-r border-ink">
+                            <div class="font-bold text-ink">${item.title}</div>
+                        </td>
+                        <td class="py-3.5 px-4 border-r border-ink text-xs font-medium text-neutral-700">${item.role}</td>
+                        <td class="py-3.5 px-4 border-r border-ink font-mono text-xs text-neutral-600">${item.photos.length} PHOTO(S)</td>
+                        <td class="py-3.5 px-4 text-right font-mono text-xs font-bold text-accent uppercase">
+                            Open Photos ↗
+                        </td>
+                    </tr>
+                `).join('');
+            }
+        }
+
+        // =========================================================================
+        // MODAL & LIGHTBOX HANDLERS
+        // =========================================================================
+        function openDetailModal(type, index) {
+            const item = type === 'project' ? TECHNICAL_PROJECTS[index] : EXPERIENCE_ACTIVITIES[index];
+            if (!item) return;
+
+            const metaEl = document.getElementById('modal-meta');
+            const titleEl = document.getElementById('modal-title');
+            const roleEl = document.getElementById('modal-role');
+            const summaryEl = document.getElementById('modal-summary');
+            const highlightsEl = document.getElementById('modal-highlights');
+            const galleryEl = document.getElementById('modal-gallery');
+            const photoCountEl = document.getElementById('modal-photo-count');
+            const modalEl = document.getElementById('detail-modal');
+
+            if (metaEl) {
+                metaEl.textContent = type === 'project'
+                    ? `TECHNICAL PROJECT // ${item.year}`
+                    : `EXPERIENCE & ACTIVITY // ${item.period}`;
+            }
+            if (titleEl) titleEl.textContent = item.title;
+            if (roleEl) roleEl.textContent = item.role;
+            if (summaryEl) summaryEl.textContent = item.summary;
+
+            if (highlightsEl) {
+                highlightsEl.innerHTML = item.highlights.map(h => `<li>${h}</li>`).join('') + (item.link ? `<li><a class="text-accent font-bold underline" href="${item.link.url}" target="_blank" rel="noopener">${item.link.label}</a></li>` : '');
+            }
+            const wrap = document.getElementById('modal-gallery-wrapper');
+            if (wrap) { wrap.classList.toggle('hidden', item.photos.length === 0);
+            }
+
+            if (photoCountEl) {
+                photoCountEl.textContent = `${item.photos.length} FILE(S)`;
+            }
+
+            if (galleryEl) {
+                galleryEl.innerHTML = item.photos.map(photo => `
+                    <figure class="border border-ink bg-paper flex flex-col overflow-hidden group">
+                        <div class="aspect-video bg-neutral-200 overflow-hidden cursor-zoom-in relative" onclick="openLightbox('${photo.src}', '${photo.caption.replace(/'/g, "\\'")}')">
+                            <img
+                                src="${photo.src}"
+                                alt="${photo.caption}"
+                                class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-200"
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x450/EFECE6/141414?text=TARUH+FOTO+DI+%0A${encodeURIComponent(photo.src)}';"
+                            >
+                        </div>
+                        <figcaption class="px-3 py-2 border-t border-ink bg-canvas font-mono text-[11px] text-neutral-700 flex justify-between items-center gap-2">
+                            <span>${photo.caption}</span>
+                            <span class="text-accent shrink-0">[ZOOM]</span>
+                        </figcaption>
+                    </figure>
+                `).join('');
+            }
+
+            if (modalEl) {
+                modalEl.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDetailModal() {
+            const modalEl = document.getElementById('detail-modal');
+            if (modalEl) {
+                modalEl.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        function openLightbox(src, caption) {
+            const lbModal = document.getElementById('lightbox-modal');
+            const lbImg = document.getElementById('lightbox-img');
+            const lbCap = document.getElementById('lightbox-caption');
+            if (lbImg) {
+                lbImg.src = src;
+                lbImg.onerror = function() {
+                    this.onerror = null;
+                    this.src = `https://placehold.co/1200x675/EFECE6/141414?text=FILE+BELUM+ADA:+${encodeURIComponent(src)}`;
+                };
+            }
+            if (lbCap) lbCap.textContent = caption;
+            if (lbModal) lbModal.classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            const lbModal = document.getElementById('lightbox-modal');
+            if (lbModal) lbModal.classList.add('hidden');
+        }
+
+        // =========================================================================
+        // CLIPBOARD & KEYBOARD SHORTCUTS
+        // =========================================================================
+        function copyText(text, message) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('toast');
+            if (toast) {
+                toast.textContent = message;
+                toast.classList.remove('hidden');
+                clearTimeout(window.__toastTimer);
+                window.__toastTimer = setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 2400);
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const lbModal = document.getElementById('lightbox-modal');
+                if (lbModal && !lbModal.classList.contains('hidden')) {
+                    closeLightbox();
+                } else {
+                    closeDetailModal();
+                }
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', renderTables);
+    </script>
+</body>
+</html>
